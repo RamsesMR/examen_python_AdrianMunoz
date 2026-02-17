@@ -1,0 +1,15 @@
+1) instala las dependencias del entorno
+pip install -r requirements.txt
+
+2)la base de datos apunta al 3308
+
+3)la clave de usuario unico es 
+user: admin
+pass: admin
+
+4) repo
+ssh:
+git@github.com:RamsesMR/examen_python_AdrianMunoz.git
+
+http:
+https://github.com/RamsesMR/examen_python_AdrianMunoz.git
